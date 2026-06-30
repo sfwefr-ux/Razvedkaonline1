@@ -1,0 +1,14 @@
+# Секреты и локальные файлы — не коммитить
+.env
+*.local
+*.log
+bot.log
+daily_report.log
+__pycache__/
+*.pyc
+snapshots/
+daily/
+# Launcher'ы с реальными ключами (используй *.example как шаблон)
+start_bot.ps1
+bot_autostart.vbs
+run_daily_report.ps1

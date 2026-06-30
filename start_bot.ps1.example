@@ -1,0 +1,14 @@
+# Шаблон запуска Telegram-бота. Скопируй в start_bot.ps1 и впиши свои ключи.
+# start_bot.ps1 в гит НЕ коммитится (см. .gitignore).
+
+$env:PYTHONIOENCODING = "utf-8"
+$env:TELEGRAM_BOT_TOKEN = "PASTE_YOUR_TELEGRAM_BOT_TOKEN"
+$env:ALLOWED_CHAT_ID = "PASTE_YOUR_CHAT_ID"
+$env:OPENROUTER_API_KEY = "PASTE_YOUR_OPENROUTER_KEY"
+$env:OPENROUTER_MODEL = "openai/gpt-4o-mini"
+$env:PERPLEXITY_API_KEY = "PASTE_YOUR_PERPLEXITY_KEY"
+$env:FIRECRAWL_API_KEY = "PASTE_YOUR_FIRECRAWL_KEY"
+$env:APIFY_TOKEN = "PASTE_YOUR_APIFY_TOKEN"
+
+Set-Location $PSScriptRoot
+python -u telegram_bot.py
