@@ -88,6 +88,14 @@ def handle(token, msg):
              f"Твой chat_id: {chat_id}")
         return
 
+    if text.startswith("/status"):
+        send(token, chat_id,
+             "🟢 Разведчик в строю.\n"
+             "Инструменты: поиск (Perplexity), разбор страниц (Firecrawl), "
+             "OSINT по конкурентам, парсинг видео (APIFY).\n"
+             "Команды: /web <url>, /report (разведка топ-10), или просто напиши запрос.")
+        return
+
     if text.startswith("/web"):
         url = text[4:].strip()
         if not url:
